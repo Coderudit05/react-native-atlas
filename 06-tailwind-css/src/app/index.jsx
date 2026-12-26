@@ -42,6 +42,8 @@ export default ComponentName;
 //
 
 // Name Badge
+/*
+
 import { Text, View } from "react-native";
 
 import "../../global.css";
@@ -55,7 +57,7 @@ const EventTicket = () => {
           <Text className="text-4xl font-extrabold">12</Text>
         </View>
         <View>
-          <Text className="text-3xl font-medium">Campus Tech Meet</Text>
+          <Text className="text-3xl font-medium mb-2">Campus Tech Meet</Text>
           <Text className="text-xl">10 AM - Computer Lab</Text>
         </View>
       </View>
@@ -64,3 +66,42 @@ const EventTicket = () => {
 };
 
 export default EventTicket;
+
+
+*/
+
+// --------------------------------------------------------------------------------
+
+// Student Id Card
+import { Image, Text, View } from "react-native";
+
+import "../../global.css";
+
+const StudentIdCard = () => {
+  return (
+    <View className="flex-1 items-center justify-center bg-[#F0F7FA]">
+      <View className="bg-white rounded-xl overflow-hidden">
+        <View className="bg-[#403DC5] p-2">
+          <Text className="text-white">Student Id Card</Text>
+        </View>
+        <View className="flex-row gap-6 p-4">
+          <Image
+            source={{ uri: "https://i.pravatar.cc/150?img=12" }}
+            className="h-20 w-20 rounded-full border-2 border-blue-400"
+          />
+          <View>
+            <Text className="text-3xl font-bold">Rahul Sharma</Text>
+            <Text className="text-xl font-medium text-gray-700">
+              Full Stack Developer
+            </Text>
+            <Text className="text-xl font-medium text-gray-700">
+              Roll no. 50 - Batch 2026
+            </Text>
+          </View>
+        </View>
+      </View>
+    </View>
+  );
+};
+
+export default StudentIdCard;
